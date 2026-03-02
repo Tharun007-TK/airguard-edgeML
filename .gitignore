@@ -36,5 +36,4 @@ dalton-dataset-files/
 # Optional model artifacts
 *.h5
 *.keras
-*.tflite
 *.pb
