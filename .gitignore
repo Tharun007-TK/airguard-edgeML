@@ -31,7 +31,6 @@ htmlcov/
 
 # Project-generated outputs
 figures/
-model_output/
 reports/
 
 # Local datasets (large/private)
