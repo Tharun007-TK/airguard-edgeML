@@ -29,10 +29,6 @@ htmlcov/
 # Logs
 *.log
 
-# Project-generated outputs
-figures/
-reports/
-
 # Local datasets (large/private)
 dalton-dataset-files/
 2.12
