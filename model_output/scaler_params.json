@@ -5,8 +5,8 @@
     "pm25",
     "voc"
   ],
-  "window_size": 20,
-  "input_dim": 80,
+  "window_size": 10,
+  "input_dim": 40,
   "mean": [
     29.636447998933793,
     44.22442761798501,

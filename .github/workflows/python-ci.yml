@@ -24,4 +24,6 @@ jobs:
 
       - name: Syntax check
         run: |
-          python -m py_compile analyze_pm_spikes.py visualize_trends.py compare_models.py tflite_model_test.py
+          python -m py_compile pm_spike_report.py prepare.py train.py
+          python -m py_compile visualize/analyze_pm_spikes.py visualize/visualize_trends.py
+          python -m py_compile tests/compare_models.py tests/tflite_model_test.py

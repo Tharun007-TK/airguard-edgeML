@@ -37,3 +37,6 @@ dalton-dataset-files/
 *.h5
 *.keras
 *.pb
+
+# Duplicate model training runs
+models2/

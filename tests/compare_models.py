@@ -1,8 +1,11 @@
 import numpy as np
 import tensorflow as tf
 
+from train import soft_f1_loss
+
 # Load original keras model
-keras_model = tf.keras.models.load_model("best_model.h5")
+model = keras.models.load_model('model_output/best_model.h5', 
+                                 custom_objects={'soft_f1_loss': soft_f1_loss})
 
 # Load tflite model
 interpreter = tf.lite.Interpreter(model_path="model_float32.tflite")
